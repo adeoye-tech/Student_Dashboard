@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+ 
+<body class="bg-slate-900">
+
+    <div class="flex min-h-screen">
+
+    <div class="w-64 bg-slate-800">
+        <div class="p-6">
+            <h1 class="text-white text-2xl font-bold">EduBoard</h1>
+            <div class="mt-10 space-y-4">
+                <a href="#" class="block bg-blue-600 text-white px-4 py-3 rounded-xl hover:bg-slate-700 hover:text-white transition duration-300">Dashboard</a>
+
+
+                <a href="#" class="block text-slate-300 hover:text-white">Courses</a>
+
+                <a href="#" class="block text-slate-300 hover:text-white">Students</a>
+
+                <a href="#" class="block text-slate-300 hover:text-white">Assignments</a>
+
+                <a href="#" class="block text-slate-300 hover:text-white">Settings</a>
+    </div>
+
+        </div>
+
+    </div>
+
+    <div class="flex-1 p-8">
+        <div class="flex justify-between items-center">
+            <h2 class="text-white text-3xl font-bold">Dashboard</h2>
+            <div class="flex items-center gap-4">
+
+            
+            <input type="text" placeholder="Search..."
+            class="bg-slate-800 text-white px-4 py-2 rounded-lg outline-none">
+
+            <div class="w-10 h-10 rounded-full bg-blue-600"></div>
+
+            </div>
+
+        </div>
+
+    
+    
+
+    <div class="grid grid-cols-3 gap-6 mt-6">
+
+        <div class="bg-slate-800 rounded-xl p-8 min-h-32 hover:bg-slate-700 transition duration-300">
+            <h3 class="text-slate-400">Total Students</h3>
+            <p class="text-3xl text-white font-bold mt-3">1,250</p>
+
+        </div>
+
+        <div class="bg-slate-800 rounded-xl p-8 min-h-32 hover:bg-slate-700 transition duration-300">
+            <h3 class="text-slate-400">Active Courses</h3>
+            <p class="text-3xl text-white font-bold mt-3">24</p>
+
+        </div>
+
+
+        <div class="bg-slate-800 rounded-xl p-8 min-h-32 hover:bg-slate-700 transition duration-300">
+            <h3 class="text-slate-400">Assignments</h3>
+            <p class="text-3xl text-white font-bold mt-3">18</p>
+         </div>
+    </div>
+
+
+        <div class="bg-blue-600 rounded-2xl p-8 mt-8 flex justify-between items-center">
+            <h2 class="text-4xl font-bold text-white">Welcome Back, Grace!</h2>
+
+            <p class="text-blue-100 mt-3 max-w-md">You have 3 new assignments and 2 upcoming classes this week.</p>
+
+            <button class="mt-6 bg-white text-blue-600 px-5 py-3 rounded-xl font-semibold">View Schedule</button>
+
+            <div class="hidden md:block">
+                <img src="images/students.png" alt="Student Illustration" class="w-56 h-56 object-contain">
+
+            </div>
+
+        </div>
+
+
+        <div class="mt-8 bg[#1c2235] rounded-2xl p-6">
+            <h2 class="text-xl font-semibold mb-4 text-white">Recent Students</h2>
+
+            <table class="w-full text-left">
+                <thead>
+                    <tr class="text-gray-400 border-b border-gray-700 hover:bg-slate-700 transition duration-300">
+                        <th class="pb-3 text-gray-300">Name</th>
+                        <th class="pb-3 text-gray-300">Course</th>
+                        <th class="pb-3 text-gray-300">Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr class="border-b border-gray-700 hover:bg-slate-700 transition duration-300">
+                        <td class="py-4 text-gray-200">Grace Johnson</td>
+                        <td class="text-gray-200">Frontend Development</td>
+                        <td class="text-green-400">Active</td>
+                    </tr>
+
+                    <tr class="border-b border-gray-700 hover:bg-slate-700 transition duration-300">
+                        <td class="py-4 text-gray-200">John David</td>
+                        <td class="text-gray-200">UI/UX Design</td>
+                        <td class="text-yellow-400">Pending</td>
+                    </tr>
+
+                    <tr class="border-b border-gray-700 hover:bg-slate-700 transition duration-300">
+                        <td class="py-4 text-gray-200">Mary Smith</td>
+                        <td class="text-gray-200">Data Analysis</td>
+                        <td class="text-blue-400">Completed</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <h2 class="text-2xl font-bold text-white mt-10 mb-6">
+    Course Progress
+</h2>
+
+<div class="grid grid-cols-3 gap-6">
+
+    <div class="bg-slate-800 p-5 rounded-xl">
+        <h3 class="text-white font-semibold">HTML & CSS</h3>
+        <p class="text-blue-400 text-2xl font-bold mt-2">80%</p>
+
+        <div class="w-full bg-slate-700 h-2 rounded-full mt-4">
+            <div class="bg-blue-500 h-2 rounded-full w-4/5"></div>
+        </div>
+    </div>
+
+    <div class="bg-slate-800 p-5 rounded-xl">
+        <h3 class="text-white font-semibold">UI/UX Design</h3>
+        <p class="text-green-400 text-2xl font-bold mt-2">65%</p>
+
+        <div class="w-full bg-slate-700 h-2 rounded-full mt-4">
+            <div class="bg-green-500 h-2 rounded-full w-2/3"></div>
+        </div>
+    </div>
+
+    <div class="bg-slate-800 p-5 rounded-xl">
+        <h3 class="text-white font-semibold">Data Analysis</h3>
+        <p class="text-yellow-400 text-2xl font-bold mt-2">45%</p>
+
+        <div class="w-full bg-slate-700 h-2 rounded-full mt-4">
+            <div class="bg-yellow-500 h-2 rounded-full w-1/2"></div>
+        </div>
+    </div>
+
+    </div>
+
+
+
+    <h2 class="text-2xl font-bold text-white mt-10 mb-6">
+    Weekly Activity
+</h2>
+
+<div class="bg-slate-800 rounded-xl p-6">
+
+    <div class="flex items-end justify-between h-64">
+
+        <div class="flex flex-col items-center">
+            <div class="bg-blue-500 w-10 h-24 rounded-t"></div>
+            <span class="text-gray-400 mt-2">Mon</span>
+        </div>
+
+        <div class="flex flex-col items-center">
+            <div class="bg-blue-500 w-10 h-40 rounded-t"></div>
+            <span class="text-gray-400 mt-2">Tue</span>
+        </div>
+
+        <div class="flex flex-col items-center">
+            <div class="bg-blue-500 w-10 h-32 rounded-t"></div>
+            <span class="text-gray-400 mt-2">Wed</span>
+        </div>
+
+        <div class="flex flex-col items-center">
+            <div class="bg-blue-500 w-10 h-52 rounded-t"></div>
+            <span class="text-gray-400 mt-2">Thu</span>
+        </div>
+
+        <div class="flex flex-col items-center">
+            <div class="bg-blue-500 w-10 h-44 rounded-t"></div>
+            <span class="text-gray-400 mt-2">Fri</span>
+        </div>
+
+        <div class="flex flex-col items-center">
+            <div class="bg-blue-500 w-10 h-36 rounded-t"></div>
+            <span class="text-gray-400 mt-2">Sat</span>
+        </div>
+
+        <div class="flex flex-col items-center">
+            <div class="bg-blue-500 w-10 h-28 rounded-t"></div>
+            <span class="text-gray-400 mt-2">Sun</span>
+        </div>
+
+    </div>
+
+        </div>
+
+        <h2 class="text-2xl font-bold text-white mt-10 mb-6">Upcoming Classes</h2>
+        <div class="bg-slate-800 rounded-xl p-6">
+            <div class="flex justify-between items-center border-b border-slate-700 pb-4">
+
+    <div>
+        <h3 class="text-white font-semibold">
+            Frontend Development
+        </h3>
+
+        <p class="text-gray-400 text-sm">
+            Today • 10:00 AM
+        </p>
+    </div>
+
+    <span class="bg-blue-500 px-3 py-1 rounded-full text-sm">
+        Live
+    </span>
+
+        </div>
+
+        <div class="flex justify-between items-center border-b border-slate-700 pb-4">
+
+    <div>
+        <h3 class="text-white font-semibold">
+           UI/UX Design
+        </h3>
+
+        <p class="text-gray-400 text-sm">
+            Tomorrow • 01:30 PM
+        </p>
+    </div>
+
+    <span class="bg-green-500 px-3 py-1 rounded-full text-sm text-white">
+        Next
+    </span>
+
+            </div>
+
+            <div class="flex justify-between items-center border-b border-slate-700 pb-4">
+
+    <div>
+        <h3 class="text-white font-semibold">
+            Data Analysis
+        </h3>
+
+        <p class="text-gray-400 text-sm">
+            Friday • 09:00 AM
+        </p>
+    </div>
+
+    <span class="bg-yellow-500 px-3 py-1 rounded-full text-sm">
+        Soon
+    </span>
+
+    </div>
+        
+    <h2 class="text-2xl font-bold text-white mt-10 mb-6">Recent Teachers</h2>
+    <div class="bg-slate-800 rounded-xl p-6">
+
+        <div class="flex items-center justify-between border-b border-slate-700 pb-4">
+
+    <div class="flex items-center gap-4">
+
+        <div class="w-12 h-12 bg-blue-600 rounded-full"></div>
+
+        <div>
+            <h3 class="text-white font-semibold">
+                Mrs. Sarah Johnson
+            </h3>
+
+            <p class="text-gray-400 text-sm">
+                Frontend Instructor
+            </p>
+        </div>
+
+    </div>
+
+    <span class="text-green-400">
+        Online
+    </span>
+
+        </div>
+
+
+    </div>
+
+            <div class="flex items-center justify-between border-b border-slate-700 pb-4">
+
+    <div class="flex items-center gap-4">
+
+        <div class="w-12 h-12 bg-blue-600 rounded-full"></div>
+
+        <div>
+
+            <h3 class="text-white font-semibold">
+                Mr. David Brown
+            </h3>
+
+            <p class="text-gray-400 text-sm">
+                UI/UX Instructor
+            </p>
+        </div>
+
+    </div>
+
+    <span class="text-yellow-400">
+        Busy
+    </span>
+
+        </div>
+
+
+        <div>
+
+            <div class="flex items-center justify-between border-b border-slate-700 pb-4">
+
+    <div class="flex items-center gap-4">
+
+        <div class="w-12 h-12 bg-blue-600 rounded-full"></div>
+
+        <div>
+            <h3 class="text-white font-semibold">
+                Mrs. Linda Adam
+            </h3>
+
+            <p class="text-gray-400 text-sm">
+                Data Analysis Instructor
+            </p>
+        </div>
+
+    </div>
+
+    <span class="text-red-400">
+        Offline
+    </span>
+
+        </div>
+    </div>
+    
+
+        </div>
+    </div>
+
+    </div>
+       
+</body>
+
+    
+
+</html>
