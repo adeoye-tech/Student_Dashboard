@@ -9,9 +9,9 @@
  
 <body class="bg-slate-900">
 
-    <div class="flex min-h-screen">
+    <div class="flex flex-col md:flex-row min-h-screen">
 
-    <div class="w-64 bg-slate-800">
+    <div class="w-full lg:w-64 bg-slate-800">
         <div class="p-6">
             <h1 class="text-white text-2xl font-bold">EduBoard</h1>
             <div class="mt-10 space-y-4">
@@ -31,14 +31,14 @@
 
     </div>
 
-    <div class="flex-1 p-8">
-        <div class="flex justify-between items-center">
+    <div class="flex-1 w-full p-4  md:p-8">
+        <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4">
             <h2 class="text-white text-3xl font-bold">Dashboard</h2>
-            <div class="flex items-center gap-4">
+            <div class="flex flex-col sm:flex-row items-start sm:items-center w-full gap-4">
 
             
             <input type="text" placeholder="Search..."
-            class="bg-slate-800 text-white px-4 py-2 rounded-lg outline-none">
+            class="w-full sm:w-auto bg-slate-800 text-white px-4 py-2 rounded-lg outline-none">
 
             <div class="w-10 h-10 rounded-full bg-blue-600"></div>
 
@@ -49,7 +49,7 @@
     
     
 
-    <div class="grid grid-cols-3 gap-6 mt-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
         <div class="bg-slate-800 rounded-xl p-8 min-h-32 hover:bg-slate-700 transition duration-300">
             <h3 class="text-slate-400">Total Students</h3>
@@ -100,7 +100,7 @@
 
                 <tbody>
                     <tr class="border-b border-gray-700 hover:bg-slate-700 transition duration-300">
-                        <td class="py-4 text-gray-200">Grace Johnson</td>
+                        <td class="py-4 text-gray-200">Grace Peter</td>
                         <td class="text-gray-200">Frontend Development</td>
                         <td class="text-green-400">Active</td>
                     </tr>
@@ -286,8 +286,9 @@
         Online
     </span>
 
-        </div>
+        
 
+        </div>
 
     </div>
 
@@ -349,6 +350,7 @@
     </div>
 
     </div>
+
        
 </body>
 
